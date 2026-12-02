@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: Blacksmithing Assistant
+## Title-frFR: Assistant Forge
+## Notes: Shows your next Blacksmithing step from 1 to 300, the bars, stones and hammer you need, every plan with its materials and where to get it, the trainers of each rank and the specializations.
+## Notes-frFR: Affiche ta prochaine étape de Forge de 1 à 300, les barres, pierres et le marteau nécessaires, chaque plan avec ses composants et où le trouver, les maîtres de chaque rang et les spécialisations.
+## Author: Aipickk
+## Version: 1.0.0
+## Category: Professions
+## Category-frFR: Métiers
+## IconTexture: Interface\AddOns\BlacksmithingAssistant\Media\Logo
+## SavedVariables: BlacksmithingAssistantDB
+## SavedVariablesPerCharacter: BlacksmithingAssistantCharDB
+## AddonCompartmentFunc: BlacksmithingAssistant_OnAddonCompartmentClick
+
+Locales\enUS.lua
+Locales\frFR.lua
+Locales\NamesFR.lua
+Data.lua
+Sources.lua
+Core.lua
+Theme.lua
+UI.lua
+Options.lua
