@@ -135,3 +135,11 @@ L["RAID"] = "dropped in raids, also at the Auction House"
 L["DUNGEON"] = "dropped in dungeons, also at the Auction House"
 L["CRYSTAL"] = "Power Crystals found in Un'Goro Crater, also at the Auction House"
 L["NEW_BAR"] = "new WoW Forever bar, from Mining (smelting), also at the Auction House"
+
+-- Gear to craft and wear
+L["GEAR_TITLE"] = "To craft and wear yourself:"
+L["GEAR_LINE"] = "- |c%s%s|r (level %d), %s"
+L["GEAR_KNOWN"] = "recipe known"
+L["GEAR_SOURCE_trainer"] = "recipe at your trainer"
+L["GEAR_SOURCE_other"] = "plans to find"
+L["GEAR_PATTERN_AT"] = "plans: %s"

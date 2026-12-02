@@ -136,3 +136,11 @@ L["RAID"] = "tombe en raid, aussi à l'hôtel des ventes"
 L["DUNGEON"] = "tombe en donjon, aussi à l'hôtel des ventes"
 L["CRYSTAL"] = "cristaux de puissance trouvés dans le cratère d'Un'Goro, aussi à l'hôtel des ventes"
 L["NEW_BAR"] = "nouvelle barre de WoW Forever, vient du Minage (fonte), aussi à l'hôtel des ventes"
+
+-- Équipement à fabriquer et porter
+L["GEAR_TITLE"] = "À fabriquer pour t'équiper :"
+L["GEAR_LINE"] = "- |c%s%s|r (niveau %d), %s"
+L["GEAR_KNOWN"] = "recette connue"
+L["GEAR_SOURCE_trainer"] = "recette chez ton maître"
+L["GEAR_SOURCE_other"] = "plans à trouver"
+L["GEAR_PATTERN_AT"] = "plans : %s"
