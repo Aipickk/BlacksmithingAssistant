@@ -785,7 +785,7 @@ ns.SOURCES = {
     [12835] = { spell = 16991, drops = { { "Quartermaster Zigris", { 1583 }, "59" } } },  -- Plans: Annihilator
     [12834] = { spell = 16990, drops = { { "Goraluk Anvilcrack", { 1583 }, "61" } } },  -- Plans: Arcanite Champion
     [12838] = { spell = 16994, drops = { { "Bannok Grimaxe", { 1583 }, "59" } } },  -- Plans: Arcanite Reaper
-    [251470] = { spell = 1252367, vendors = { { "Meilosh", { 361 }, "H" } }, rep = { "Timbermaw Hold", "R" } },  -- Plans: Bagh Nakh
+    [251470] = { spell = 1252367, vendors = { { "Meilosh", { 361 }, "AH" } }, rep = { "Timbermaw Hold", "R" } },  -- Plans: Bagh Nakh
     [19208] = { spell = 23638, vendors = { { "Lokhtos Darkbargainer", { 1584 }, "AH" } }, rep = { "Thorium Brotherhood", "R" } },  -- Plans: Black Amnesty
     [22220] = { spell = 27589, drops = { { "Moam", { 3429 }, "9999" } } },  -- Plans: Black Grasp of the Destroyer
     [19209] = { spell = 23639, vendors = { { "Lokhtos Darkbargainer", { 1584 }, "AH" } }, rep = { "Thorium Brotherhood", "R" } },  -- Plans: Blackfury
@@ -850,7 +850,7 @@ ns.SOURCES = {
     [22389] = { spell = 27832, drops = { { "Ysondre", { 10 }, "9999" }, { "Taerar", { 10 }, "9999" }, { "Tyranosaur", { 16667 }, "" } }, dropCount = 30, world = true },  -- Plans: Sageblade
     [274014] = { spell = 1292983, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Plans: Shoulders of Glory
     [251451] = { spell = 1252348, drops = { { "Bloodaxe Veteran", { 1583 }, "58-59" } } },  -- Plans: Stalwart Helm
-    [251469] = { spell = 1252366, vendors = { { "Meilosh", { 361 }, "H" } }, rep = { "Timbermaw Hold", "R" } },  -- Plans: Stormcarver
+    [251469] = { spell = 1252366, vendors = { { "Meilosh", { 361 }, "AH" } }, rep = { "Timbermaw Hold", "R" } },  -- Plans: Stormcarver
     [12720] = { spell = 16741, drops = { { "Emeriss", { 10 }, "9999" }, { "Azuregos", { 16 }, "9999" }, { "Taerar", { 10 }, "9999" } }, dropCount = 39, world = true, objects = { { "Eternium Lockbox", {  } } } },  -- Plans: Stronghold Gauntlets
     [18592] = { spell = 21161, quests = { { "A Binding Contract", 7604, 1584, 60, 3 } } },  -- Plans: Sulfuron Hammer
     [22222] = { spell = 27587, drops = { { "The Prophet Skeram", { 3428 }, "9999" } } },  -- Plans: Thick Obsidian Breastplate
