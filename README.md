@@ -15,6 +15,7 @@
 - The 64 plans sold for Merchant's Favor at the camps of the Azeroth Commerce Authority (Alliance) and Durotar Supply and Logistics (Horde) show their Favor cost, the reputation they need and how to earn Merchant's Favor. Plans that need a reputation show the faction and the standing.
 - Opens next to the profession window when you open Blacksmithing, and closes when you switch to another profession or close it. Once you have moved the window, it always reopens where you left it. You can turn this off in the settings.
 - Item, recipe, specialization and zone names come from the game, so they appear in your client's language. The interface is in English and French.
+- **Camp tab**: the camp objects of the profession (Sharpening Wheel (trainer, skill 20), Anvil (blueprint from Gilnid, The Deadmines, skill 140) and Master Forge (blueprint from Golem Lord Argelmach, Blackrock Depths, skill 300; its Golem Heart also drops from him)), whether you know each one, and its materials. Below, every reputation your recipes ask for: your standing, how much you still need, and how to gain it (repeatable turn-ins with the items and how many, quests and zones). Recipes sold against a reputation also show how much you still need.
 
 ## Commands
 
@@ -68,6 +69,7 @@ The window uses Metamorphous and Zilla Slab, under the SIL Open Font License (li
 - Les 64 plans vendus contre de la Faveur marchande aux camps de l'Administration commerciale d'Azeroth (Alliance) et des Transports logistiques Durotar (Horde) affichent leur coût en Faveur, la réputation demandée et comment gagner de la Faveur marchande. Les plans qui demandent une réputation affichent la faction et le niveau demandé.
 - S'ouvre à côté de la fenêtre de métier quand tu ouvres la Forge, et se ferme quand tu passes à un autre métier ou que tu la fermes. Une fois que tu as déplacé la fenêtre, elle se rouvre toujours là où tu l'as laissée. Tu peux le désactiver dans les réglages.
 - Les noms des objets, des recettes, des spécialisations et des zones viennent du jeu, dans la langue de ton client. L'interface est en français et en anglais.
+- **Onglet Camp** : les objets de camp du métier (Meule à aiguiser (maître, compétence 20), Enclume (plan sur Gilnid, Les Mortemines, compétence 140) et Forge magistrale (plan sur le Seigneur golem Argelmach, Profondeurs de Rochenoire, compétence 300 ; son Cœur de golem tombe aussi sur lui)), si tu connais chacun, et ses composants. En dessous, chaque réputation que demandent tes recettes : où tu en es, combien il te manque et comment la gagner (objets à rendre en boucle et combien, quêtes et zones). Les recettes vendues contre une réputation indiquent aussi combien il te manque.
 
 ## Commandes
 
